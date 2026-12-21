@@ -5,6 +5,14 @@ Developer project and task management, built with MongoDB, Express, React and No
 ## Problem
 Developers juggling several projects lose track of what is pending, urgent or finished. DevTrack keeps projects, tasks, priorities and deadlines in one private workspace.
 
+## Features
+- User registration and JWT-based authentication
+- Project creation, editing and deletion
+- Task creation, editing and deletion
+- Task priorities, deadlines and status tracking
+- Search and filtering
+- Dashboard statistics
+  
 ## Run it
 Needs Node 20+ and MongoDB (local or Atlas).
 
@@ -41,5 +49,5 @@ React component → `api()` adds the JWT → Vite proxy → Express → `require
 - Logout only removes the token in the browser; it stays valid until it expires (1 day).
 - No rate limiting, password reset or pagination.
 - Project deletion is not wrapped in a transaction.
-- The UI edits task status only, not name, priority or deadline (the API supports it).
+- Tasks can be edited, including title, project, priority and deadline.
 - No automated frontend tests; the proxy setup covers development only.
